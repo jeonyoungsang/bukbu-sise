@@ -1,0 +1,38 @@
+name: 실거래가 자동 업데이트
+
+on:
+  schedule:
+    - cron: '10 18 * * *'   # 매일 새벽 3시 10분 (한국 시간)
+  workflow_dispatch:         # 버튼으로 직접 실행
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: 국토부 실거래가 받기
+        env:
+          SERVICE_KEY: ${{ secrets.SERVICE_KEY }}
+        run: node scripts/fetch.mjs
+      - name: 바뀐 데이터 저장
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --staged --quiet || git commit -m "데이터 업데이트 $(TZ=Asia/Seoul date +%Y-%m-%d)"
+          git push
+      - name: 웹사이트 새로 고치기
+        run: |
+          curl -s -X POST -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/${{ github.repository }}/pages/builds" || true
