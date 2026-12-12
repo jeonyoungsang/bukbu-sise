@@ -1,0 +1,9 @@
+[
+  { "id": "goyang",    "name": "고양시",   "codes": ["41281", "41285", "41287"] },
+  { "id": "paju",      "name": "파주시",   "codes": ["41480"] },
+  { "id": "gimpo",     "name": "김포시",   "codes": ["41570"] },
+  { "id": "namyangju", "name": "남양주시", "codes": ["41360"] },
+  { "id": "siheung",   "name": "시흥시",   "codes": ["41390"] },
+  { "id": "guri",      "name": "구리시",   "codes": ["41310"] },
+  { "id": "uijeongbu", "name": "의정부시", "codes": ["41150"] }
+]
