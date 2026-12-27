@@ -3,6 +3,570 @@
  "source": "한국부동산원 청약홈",
  "list": [
   {
+   "id": "2026910264",
+   "name": "시흥 은계 에피트(조합원 취소분)",
+   "area": "시흥시",
+   "addr": "경기도 시흥시 은행동 289-31번지 일원",
+   "kind": "무순위·잔여",
+   "units": 16,
+   "sizes": "48~59㎡",
+   "min": 37900,
+   "max": 48500,
+   "start": "2026-10-20",
+   "end": "2026-10-20",
+   "win": "2026-10-23",
+   "contract": [
+    "2026-10-28",
+    "2026-10-28"
+   ],
+   "move": "2026-10",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910264&pblancNo=2026910264"
+  },
+  {
+   "id": "2026940225",
+   "name": "엘리프 검단 포레듀(AA32블록)(4차)",
+   "area": "인천 검단",
+   "addr": "인천광역시 검단구 검단신도시 AA32BL(마전동)",
+   "kind": "임의공급",
+   "units": 23,
+   "sizes": "84~98㎡",
+   "min": 57800,
+   "max": 69200,
+   "start": "2026-10-21",
+   "end": "2026-10-26",
+   "win": "2026-10-29",
+   "contract": [
+    "2026-11-05",
+    "2026-11-05"
+   ],
+   "move": "2028-03",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940225&pblancNo=2026940225"
+  },
+  {
+   "id": "2026940235",
+   "name": "운정 아이파크 포레스트(2차)",
+   "area": "파주시",
+   "addr": "파주메디컬클러스터 도시개발구역 A2BL (경기도 파주시 서패동 432번지 일원)",
+   "kind": "임의공급",
+   "units": 20,
+   "sizes": "84~113㎡",
+   "min": 66260,
+   "max": 88930,
+   "start": "2026-10-23",
+   "end": "2026-10-23",
+   "win": "2026-10-28",
+   "contract": [
+    "2026-11-04",
+    "2026-11-04"
+   ],
+   "move": "2028-12",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940235&pblancNo=2026940235"
+  },
+  {
+   "id": "2026940231",
+   "name": "의정부역 센트럴 아이파크 (5차)",
+   "area": "의정부시",
+   "addr": "경기도 의정부시 의정부동 253-19번지 일원",
+   "kind": "임의공급",
+   "units": 8,
+   "sizes": "84㎡",
+   "min": 79600,
+   "max": 82600,
+   "start": "2026-10-23",
+   "end": "2026-10-23",
+   "win": "2026-10-28",
+   "contract": [
+    "2026-10-30",
+    "2026-10-30"
+   ],
+   "move": "2029-12",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940231&pblancNo=2026940231"
+  },
+  {
+   "id": "2026910268",
+   "name": "신천역 에피트(3차)",
+   "area": "시흥시",
+   "addr": "경기도 시흥시 시흥대로 1110",
+   "kind": "무순위·잔여",
+   "units": 8,
+   "sizes": "84~111㎡",
+   "min": 64630,
+   "max": 84430,
+   "start": "2026-10-26",
+   "end": "2026-10-26",
+   "win": "2026-10-29",
+   "contract": [
+    "2026-11-03",
+    "2026-11-03"
+   ],
+   "move": "2026-11",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910268&pblancNo=2026910268"
+  },
+  {
+   "id": "2026940241",
+   "name": "풍무역세권 수자인 그라센트 2차(5차)",
+   "area": "김포시",
+   "addr": "경기도 김포시 풍무역세권도시개발사업 B1BL(김포시 사우동 167-1번지)",
+   "kind": "임의공급",
+   "units": 4,
+   "sizes": "105㎡",
+   "min": 82530,
+   "max": 82530,
+   "start": "2026-10-30",
+   "end": "2026-10-30",
+   "win": "2026-11-04",
+   "contract": [
+    "2026-11-06",
+    "2026-11-06"
+   ],
+   "move": "2029-01",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940241&pblancNo=2026940241"
+  },
+  {
+   "id": "2026000518",
+   "name": "GTX운정중앙역 시티프라디움 4단지(후속사업)",
+   "area": "파주시",
+   "addr": "경기도 파주시 파주운정3지구 주상복합 4블록(경기도 파주시 동패동 400-7번지 일원)",
+   "kind": "민영",
+   "units": 358,
+   "sizes": "60~84㎡",
+   "min": 60100,
+   "max": 81400,
+   "special": [
+    "2026-11-02",
+    "2026-11-02"
+   ],
+   "rank1": [
+    "2026-11-03",
+    "2026-11-03"
+   ],
+   "rank2": [
+    "2026-11-04",
+    "2026-11-04"
+   ],
+   "start": "2026-11-02",
+   "end": "2026-11-04",
+   "win": "2026-11-11",
+   "contract": [
+    "2026-11-25",
+    "2026-11-29"
+   ],
+   "move": "2030-07",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000518&pblancNo=2026000518"
+  },
+  {
+   "id": "2026000517",
+   "name": "GTX운정중앙역 시티프라디움 3단지(후속사업)",
+   "area": "파주시",
+   "addr": "경기도 파주시 파주운정3지구 주상복합 3블록(경기도 파주시 동패동 1673번지 일원)",
+   "kind": "민영",
+   "units": 337,
+   "sizes": "60~115㎡",
+   "min": 58900,
+   "max": 99400,
+   "special": [
+    "2026-11-02",
+    "2026-11-02"
+   ],
+   "rank1": [
+    "2026-11-03",
+    "2026-11-03"
+   ],
+   "rank2": [
+    "2026-11-04",
+    "2026-11-04"
+   ],
+   "start": "2026-11-02",
+   "end": "2026-11-04",
+   "win": "2026-11-10",
+   "contract": [
+    "2026-11-25",
+    "2026-11-29"
+   ],
+   "move": "2030-07",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000517&pblancNo=2026000517"
+  },
+  {
+   "id": "2026930042",
+   "name": "파주 운정신도시 우미 린 더 센텀",
+   "area": "파주시",
+   "addr": "경기도 파주시 물향기1로 45(동패동) 운정중앙역 우미 린 더 센텀",
+   "kind": "무순위·잔여",
+   "units": 1,
+   "sizes": "84㎡",
+   "min": 54250,
+   "max": 54250,
+   "special": [
+    "2026-11-02",
+    "2026-11-02"
+   ],
+   "start": "2026-11-02",
+   "end": "2026-11-02",
+   "win": "2026-11-05",
+   "contract": [
+    "2026-11-13",
+    "2026-11-13"
+   ],
+   "move": "2027-01",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930042&pblancNo=2026930042"
+  },
+  {
+   "id": "2026910257",
+   "name": "파주 운정신도시 우미 린 더 센텀",
+   "area": "파주시",
+   "addr": "경기도 파주시 물향기1로 45(동패동) 운정중앙역 우미 린 더 센텀",
+   "kind": "무순위·잔여",
+   "units": 2,
+   "sizes": "84㎡",
+   "min": 53450,
+   "max": 54250,
+   "start": "2026-11-02",
+   "end": "2026-11-02",
+   "win": "2026-11-05",
+   "contract": [
+    "2026-11-13",
+    "2026-11-13"
+   ],
+   "move": "2027-01",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910257&pblancNo=2026910257"
+  },
+  {
+   "id": "2026940246",
+   "name": "고촌센트럴자이(14차)",
+   "area": "김포시",
+   "addr": "경기도 김포시 고촌읍 신곡리 김포신곡6지구 도시개발사업구역 A3BL",
+   "kind": "임의공급",
+   "units": 10,
+   "sizes": "84~105㎡",
+   "min": 74520,
+   "max": 93780,
+   "start": "2026-11-04",
+   "end": "2026-11-05",
+   "win": "2026-11-10",
+   "contract": [
+    "2026-11-12",
+    "2026-11-12"
+   ],
+   "move": "2027-05",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940246&pblancNo=2026940246"
+  },
+  {
+   "id": "2026000472",
+   "name": "구리갈매역세권 B-1블록 신안인스빌 디센트",
+   "area": "구리시",
+   "addr": "경기도 구리시 구리갈매역세권 B-1블록",
+   "kind": "민영",
+   "units": 213,
+   "sizes": "75~84㎡",
+   "min": 69580,
+   "max": 78500,
+   "special": [
+    "2026-11-09",
+    "2026-11-09"
+   ],
+   "rank1": [
+    "2026-11-10",
+    "2026-11-10"
+   ],
+   "rank2": [
+    "2026-11-11",
+    "2026-11-11"
+   ],
+   "start": "2026-11-09",
+   "end": "2026-11-11",
+   "win": "2026-11-17",
+   "contract": [
+    "2026-11-30",
+    "2026-12-02"
+   ],
+   "move": "2028-08",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000472&pblancNo=2026000472"
+  },
+  {
+   "id": "2026000525",
+   "name": "엘리프 시흥 더프라임",
+   "area": "시흥시",
+   "addr": "경기도 시흥시 거모동 시흥거모지구 B-5블록",
+   "kind": "민영",
+   "units": 304,
+   "sizes": "84㎡",
+   "min": 59910,
+   "max": 59930,
+   "special": [
+    "2026-11-09",
+    "2026-11-09"
+   ],
+   "rank1": [
+    "2026-11-10",
+    "2026-11-10"
+   ],
+   "rank2": [
+    "2026-11-11",
+    "2026-11-11"
+   ],
+   "start": "2026-11-09",
+   "end": "2026-11-11",
+   "win": "2026-11-17",
+   "contract": [
+    "2026-11-28",
+    "2026-11-30"
+   ],
+   "move": "2029-08",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000525&pblancNo=2026000525"
+  },
+  {
+   "id": "2026910281",
+   "name": "빌리브센트하이(2차)",
+   "area": "남양주시",
+   "addr": "경기도 남양주시 화도읍 마석우리 295-32번지 일원",
+   "kind": "무순위·잔여",
+   "units": 5,
+   "sizes": "84~98㎡",
+   "min": 67700,
+   "max": 78200,
+   "start": "2026-11-09",
+   "end": "2026-11-09",
+   "win": "2026-11-12",
+   "contract": [
+    "2026-11-14",
+    "2026-11-14"
+   ],
+   "move": "2026-12",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910281&pblancNo=2026910281"
+  },
+  {
+   "id": "2026910280",
+   "name": "오남역 서희스타힐스 여의재 3단지 (조합원 취소분)",
+   "area": "남양주시",
+   "addr": "경기도 남양주시 오남읍 양지리 186-10번지 일원",
+   "kind": "무순위·잔여",
+   "units": 6,
+   "sizes": "75~84㎡",
+   "min": 64900,
+   "max": 70900,
+   "start": "2026-11-11",
+   "end": "2026-11-11",
+   "win": "2026-11-16",
+   "contract": [
+    "2026-11-18",
+    "2026-11-18"
+   ],
+   "move": "2029-01",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910280&pblancNo=2026910280"
+  },
+  {
+   "id": "2026910276",
+   "name": "인천 검단신도시 AB20-2블록 중흥S-클래스 에듀파크",
+   "area": "인천 검단",
+   "addr": "인천광역시 검단지구 공동주택용지 AB20-2BL",
+   "kind": "무순위·잔여",
+   "units": 1,
+   "sizes": "84㎡",
+   "min": 48400,
+   "max": 48400,
+   "start": "2026-11-11",
+   "end": "2026-11-11",
+   "win": "2026-11-16",
+   "contract": [
+    "2026-11-23",
+    "2026-11-23"
+   ],
+   "move": "2027-06",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910276&pblancNo=2026910276"
+  },
+  {
+   "id": "2026940254",
+   "name": "의정부역 센트럴 아이파크(6차)",
+   "area": "의정부시",
+   "addr": "경기도 의정부시 의정부동 253-19번지 일원",
+   "kind": "임의공급",
+   "units": 6,
+   "sizes": "84㎡",
+   "min": 79600,
+   "max": 81400,
+   "start": "2026-11-13",
+   "end": "2026-11-13",
+   "win": "2026-11-18",
+   "contract": [
+    "2026-11-20",
+    "2026-11-20"
+   ],
+   "move": "2029-12",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940254&pblancNo=2026940254"
+  },
+  {
+   "id": "2026000553",
+   "name": "의정부역 펠리스타워 양우내안애",
+   "area": "의정부시",
+   "addr": "경기도 의정부시 의정부동 424번지 일원 ",
+   "kind": "민영",
+   "units": 414,
+   "sizes": "59~84㎡",
+   "min": 63720,
+   "max": 86314,
+   "special": [
+    "2026-11-16",
+    "2026-11-16"
+   ],
+   "rank1": [
+    "2026-11-17",
+    "2026-11-17"
+   ],
+   "rank2": [
+    "2026-11-18",
+    "2026-11-18"
+   ],
+   "start": "2026-11-16",
+   "end": "2026-11-18",
+   "win": "2026-11-24",
+   "contract": [
+    "2026-12-07",
+    "2026-12-09"
+   ],
+   "move": "2031-01",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000553&pblancNo=2026000553"
+  },
+  {
+   "id": "2026940261",
+   "name": "e편한세상 헤이리",
+   "area": "파주시",
+   "addr": "경기도 파주시 탄현면 헤이리로 372",
+   "kind": "임의공급",
+   "units": 15,
+   "sizes": "84㎡",
+   "min": 43100,
+   "max": 43600,
+   "start": "2026-11-23",
+   "end": "2026-11-23",
+   "win": "2026-11-27",
+   "contract": [
+    "2026-12-05",
+    "2026-12-05"
+   ],
+   "move": "2026-12",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940261&pblancNo=2026940261"
+  },
+  {
+   "id": "2026910307",
+   "name": "인천 검단신도시 AB13블록 호반써밋Ⅲ",
+   "area": "인천 검단",
+   "addr": "인천 검단신도시 AB13블록 호반써밋 아라 (인천광역시 검단구 이음4로 101)",
+   "kind": "무순위·잔여",
+   "units": 1,
+   "sizes": "97㎡",
+   "min": 64280,
+   "max": 64280,
+   "start": "2026-11-24",
+   "end": "2026-11-24",
+   "win": "2026-11-27",
+   "contract": [
+    "2026-12-07",
+    "2026-12-07"
+   ],
+   "move": "2026-12",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910307&pblancNo=2026910307"
+  },
+  {
+   "id": "2026000585",
+   "name": "고양 한신더휴 퍼스트원",
+   "area": "고양시",
+   "addr": "경기도 고양시 덕양구 행신동 173-1번지 일원",
+   "kind": "민영",
+   "units": 102,
+   "sizes": "59~84㎡",
+   "min": 64472,
+   "max": 84579,
+   "special": [
+    "2026-11-30",
+    "2026-11-30"
+   ],
+   "rank1": [
+    "2026-12-01",
+    "2026-12-01"
+   ],
+   "rank2": [
+    "2026-12-02",
+    "2026-12-02"
+   ],
+   "start": "2026-11-30",
+   "end": "2026-12-02",
+   "win": "2026-12-09",
+   "contract": [
+    "2026-12-21",
+    "2026-12-23"
+   ],
+   "move": "2029-05",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000585&pblancNo=2026000585"
+  },
+  {
+   "id": "2026940269",
+   "name": "풍무역세권 수자인 그라센트 2차(6차)",
+   "area": "김포시",
+   "addr": "경기도 김포시 풍무역세권도시개발사업 B1BL(김포시 사우동 167-1번지)",
+   "kind": "임의공급",
+   "units": 6,
+   "sizes": "105㎡",
+   "min": 82530,
+   "max": 82530,
+   "start": "2026-12-11",
+   "end": "2026-12-15",
+   "win": "2026-12-18",
+   "contract": [
+    "2026-12-19",
+    "2026-12-19"
+   ],
+   "move": "2029-01",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940269&pblancNo=2026940269"
+  },
+  {
+   "id": "2026000635",
+   "name": "시흥 은계 에피트(조합원 취소분)(2회차)",
+   "area": "시흥시",
+   "addr": "경기도 시흥시 은행동 289-31번지 일원",
+   "kind": "민영",
+   "units": 3,
+   "sizes": "39~59㎡",
+   "min": 30977,
+   "max": 44600,
+   "rank1": [
+    "2026-12-21",
+    "2026-12-21"
+   ],
+   "rank2": [
+    "2026-12-22",
+    "2026-12-22"
+   ],
+   "start": "2026-12-21",
+   "end": "2026-12-22",
+   "win": "2026-12-29",
+   "contract": [
+    "2027-01-09",
+    "2027-01-11"
+   ],
+   "move": "2027-01",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000635&pblancNo=2026000635"
+  },
+  {
+   "id": "2026940275",
+   "name": "고촌센트럴자이(15차)",
+   "area": "김포시",
+   "addr": "경기도 김포시 고촌읍 신곡리 김포신곡6지구 도시개발사업구역 A3BL",
+   "kind": "임의공급",
+   "units": 9,
+   "sizes": "84~105㎡",
+   "min": 74520,
+   "max": 93780,
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "win": "2026-12-29",
+   "contract": [
+    "2026-12-31",
+    "2026-12-31"
+   ],
+   "move": "2027-08",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940275&pblancNo=2026940275"
+  },
+  {
    "id": "2026000616",
    "name": "검단 서해그랑블 라비에",
    "area": "인천 검단",
@@ -12,7 +576,6 @@
    "sizes": "84㎡",
    "min": 59180,
    "max": 59980,
-   "notice": "2026-12-18",
    "special": [
     "2026-12-28",
     "2026-12-28"
@@ -34,110 +597,6 @@
    ],
    "move": "2030-10",
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000616&pblancNo=2026000616"
-  },
-  {
-   "id": "2026000635",
-   "name": "시흥 은계 에피트(조합원 취소분)(2회차)",
-   "area": "시흥시",
-   "addr": "경기도 시흥시 은행동 289-31번지 일원",
-   "kind": "민영",
-   "units": 3,
-   "sizes": "39~59㎡",
-   "min": 30977,
-   "max": 44600,
-   "notice": "2026-12-11",
-   "rank1": [
-    "2026-12-21",
-    "2026-12-21"
-   ],
-   "rank2": [
-    "2026-12-22",
-    "2026-12-22"
-   ],
-   "start": "2026-12-21",
-   "end": "2026-12-22",
-   "win": "2026-12-29",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000635&pblancNo=2026000635",
-   "contract": [
-    "2027-01-09",
-    "2027-01-11"
-   ],
-   "move": "2027-01"
-  },
-  {
-   "id": "2026000585",
-   "name": "고양 한신더휴 퍼스트원",
-   "area": "고양시",
-   "addr": "경기도 고양시 덕양구 행신동 173-1번지 일원",
-   "kind": "민영",
-   "units": 102,
-   "sizes": "59~84㎡",
-   "min": 64472,
-   "max": 84579,
-   "notice": "2026-11-19",
-   "special": [
-    "2026-11-30",
-    "2026-11-30"
-   ],
-   "rank1": [
-    "2026-12-01",
-    "2026-12-01"
-   ],
-   "start": "2026-11-30",
-   "end": "2026-12-02",
-   "win": "2026-12-09",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000585&pblancNo=2026000585",
-   "rank2": [
-    "2026-12-02",
-    "2026-12-02"
-   ],
-   "contract": [
-    "2026-12-21",
-    "2026-12-23"
-   ],
-   "move": "2029-05"
-  },
-  {
-   "id": "2026940275",
-   "name": "고촌센트럴자이(15차)",
-   "area": "김포시",
-   "addr": "경기도 김포시 고촌읍",
-   "kind": "임의공급",
-   "units": 9,
-   "min": 74520,
-   "max": 93780,
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "win": "2026-12-29",
-   "url": "https://www.applyhome.co.kr"
-  },
-  {
-   "id": "2026940269",
-   "name": "풍무역세권 수자인 그라센트 2차(6차)",
-   "area": "김포시",
-   "addr": "경기도 김포시",
-   "kind": "임의공급",
-   "units": 6,
-   "min": 82530,
-   "max": 82530,
-   "start": "2026-12-11",
-   "end": "2026-12-15",
-   "win": "2026-12-18",
-   "url": "https://www.applyhome.co.kr"
-  },
-  {
-   "id": "seed-janghyeon",
-   "name": "e편한세상 시흥장현 퍼스트베뉴",
-   "area": "시흥시",
-   "addr": "경기도 시흥시",
-   "kind": "취소 후 재공급",
-   "units": 1,
-   "min": 45700,
-   "max": 45700,
-   "start": "2026-12-07",
-   "end": "2026-12-07",
-   "win": "2026-12-10",
-   "url": "https://www.applyhome.co.kr"
   }
  ]
 }
