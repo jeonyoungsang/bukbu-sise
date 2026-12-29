@@ -1,27 +1,7 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "source": "한국부동산원 청약홈",
  "list": [
-  {
-   "id": "2026910264",
-   "name": "시흥 은계 에피트(조합원 취소분)",
-   "area": "시흥시",
-   "addr": "경기도 시흥시 은행동 289-31번지 일원",
-   "kind": "무순위·잔여",
-   "units": 16,
-   "sizes": "48~59㎡",
-   "min": 37900,
-   "max": 48500,
-   "start": "2026-10-20",
-   "end": "2026-10-20",
-   "win": "2026-10-23",
-   "contract": [
-    "2026-10-28",
-    "2026-10-28"
-   ],
-   "move": "2026-10",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910264&pblancNo=2026910264"
-  },
   {
    "id": "2026940225",
    "name": "엘리프 검단 포레듀(AA32블록)(4차)",
