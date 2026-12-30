@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "source": "한국부동산원 청약홈",
  "list": [
   {
@@ -577,6 +577,38 @@
    ],
    "move": "2030-10",
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000616&pblancNo=2026000616"
+  },
+  {
+   "id": "2026000647",
+   "name": "구리갈매역세권 S-1블록 우미 린 더 시그니처",
+   "area": "구리시",
+   "addr": "경기도 구리시 구리갈매역세권 공공주택지구 S1BL",
+   "kind": "민영",
+   "units": 734,
+   "sizes": "84~111㎡",
+   "min": 79500,
+   "max": 91300,
+   "special": [
+    "2027-01-11",
+    "2027-01-11"
+   ],
+   "rank1": [
+    "2027-01-12",
+    "2027-01-12"
+   ],
+   "rank2": [
+    "2027-01-13",
+    "2027-01-13"
+   ],
+   "start": "2027-01-11",
+   "end": "2027-01-13",
+   "win": "2027-01-19",
+   "contract": [
+    "2027-02-01",
+    "2027-02-04"
+   ],
+   "move": "2029-11",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000647&pblancNo=2026000647"
   }
  ]
 }
